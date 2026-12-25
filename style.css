@@ -40,3 +40,5 @@ details { border-top: 1px solid var(--line); padding: 14px 0; }
 details:first-of-type { border-top: 0; }
 summary { cursor: pointer; font-weight: 600; color: var(--ink); }
 details p { margin-top: 8px; }
+.switch { font-size: 14px; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; color: var(--muted); text-decoration: none; }
+.switch:hover { color: var(--ink); }
